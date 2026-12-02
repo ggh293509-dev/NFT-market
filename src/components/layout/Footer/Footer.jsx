@@ -2,11 +2,11 @@ import "./Footer.css"
 
 const Footer = () => {
   return (
-    <Footer id="Footer">
+    <footer id="Footer">
       <div className="container">
         <div className="footer">FOOTER</div>
       </div>
-    </Footer>
+    </footer>
   );
 };
 
