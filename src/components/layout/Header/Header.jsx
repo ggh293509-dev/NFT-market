@@ -1,13 +1,15 @@
-import "./Header.css"
+import Footer from "./components/layout/Footer/Footer";
+import Header from "./components/layout/Header/Header";
+import MainPage from "./components/pages/MainPage/MainPage";
 
-const Header = () => {
+const App = () => {
   return (
-    <Header id="Header">
-      <div className="container">
-        <div className="Header">HEADER</div>
-      </div>
-    </Header>
+    <div className="APP">
+      <Header />
+      <MainPage />
+      <Footer />
+    </div>
   );
 };
 
-export default Header;
+export default App;
