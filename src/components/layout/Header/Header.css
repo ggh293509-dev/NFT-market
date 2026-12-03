@@ -1,9 +1,6 @@
-#Header{
-    .container{
-        .Header{
-            h1{
-                color: red;
-            }
-        }
+#header{
+    padding: 40px 0;
+    .header{
+        color: white;
     }
 }
