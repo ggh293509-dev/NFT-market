@@ -1,0 +1,93 @@
+#trending {
+  padding: 60px 0 60px 0;
+  .trending {
+    .trending-top {
+      margin-bottom: 70px;
+      h4 {
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 38px;
+        margin-bottom: 13px;
+        color: #ffffff;
+        line-height: 120%;
+        letter-spacing: 0%;
+        text-transform: capitalize;
+      }
+      p {
+        font-family: var(--font-sans);
+        font-weight: 400;
+        font-size: 22px;
+        color: #ffffffcb;
+        line-height: 160%;
+        letter-spacing: 0%;
+        text-transform: capitalize;
+      }
+    }
+    .trending-bottom-cards {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+      .trending-bottom-card {
+        display: flex;
+        flex-direction: column;
+        border-radius: 20px;
+        gap: 15px;
+        width: 430px;
+        height: 525px;
+        #img {
+          width: 430px;
+        }
+        .img {
+          width: 125px;
+        }
+        .trending-bottom-card-block {
+          display: flex;
+          justify-content: space-between;
+          align-items: end;
+          .h3 {
+            width: 125px;
+            height: 125px;
+            border-radius: 20px;
+            padding: 40px 17px;
+            background-color: #a259ff;
+            font-family: var(--font-sans);
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 25px;
+            color: #ffffff;
+            line-height: 160%;
+            letter-spacing: 0%;
+            text-align: center;
+            vertical-align: middle;
+            text-transform: capitalize;
+          }
+        }
+        .trending-bottom-card-block1 {
+          h3 {
+            font-family: var(--font-sans);
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 22px;
+            color: #ffffff;
+            line-height: 140%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          }
+          .imgXp {
+            display: flex;
+            gap: 12px;
+            p {
+              font-family: var(--font-sans);
+              font-weight: 400;
+              color: #ffffffc8;
+              font-size: 16px;
+              line-height: 140%;
+              letter-spacing: 0%;
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -96,6 +96,7 @@ video {
   font: inherit;
   font-size: 100%;
   vertical-align: baseline;
+  background-color: #2b2b2b;
 }
 
 article,
@@ -127,7 +128,7 @@ blockquote::before,
 blockquote::after,
 q::before,
 q::after {
-  content: '';
+  content: "";
 }
 
 table {
@@ -159,7 +160,6 @@ svg {
   display: block;
   max-width: 100%;
 }
-
 
 body {
   line-height: 1.5;
