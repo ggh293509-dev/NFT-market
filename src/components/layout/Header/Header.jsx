@@ -1,10 +1,15 @@
 import "./Header.css";
+import HeaderLeft from "./HeaderLeft";
+import HeaderRight from "./HeaderRight";
 
 const Header = () => {
   return (
     <header id="header">
       <div className="container">
-        <div className="header"></div>
+        <div className="header">
+          <HeaderLeft/>
+          <HeaderRight/>
+        </div>
       </div>
     </header>
   );
