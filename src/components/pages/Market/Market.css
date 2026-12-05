@@ -1,0 +1,151 @@
+.nft-page {
+  background: #1c1c1f;
+  color: #f1f1f1;
+  padding: 32px 28px 40px;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  box-sizing: border-box;
+}
+.nft-page * {
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+.sub {
+  font-size: 12px;
+  margin: -14px 0 0;
+  color: #c9c9c9;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  max-width: 560px;
+}
+.cat {
+  position: relative;
+  aspect-ratio: 1 / 1.05;
+  border: 0;
+  border-radius: 14px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+.cat:hover {
+  transform: translateY(-3px);
+}
+.cat:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.cat-active {
+  box-shadow: 0 0 0 2px #fff;
+}
+.cat-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8px 10px;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: left;
+  background: rgba(30, 30, 34, 0.72);
+}
+
+.discover {
+  margin-top: 56px;
+}
+.discover-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  max-width: 720px;
+}
+.see-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  font-size: 10px;
+  color: #cfc4ff;
+  background: transparent;
+  border: 1px solid #6a5acd;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.see-all:hover {
+  background: rgba(106, 90, 205, 0.18);
+}
+
+.nft-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+  max-width: 720px;
+}
+.nft {
+  background: #2b2b2f;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.nft-img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.nft-info {
+  padding: 12px 14px 14px;
+}
+.nft-info h3 {
+  margin: 0 0 6px;
+  font-size: 12px;
+}
+.author {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 9px;
+  color: #bdbdbd;
+  margin-bottom: 14px;
+}
+.avatar {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e0603a, #8a5a9a);
+}
+.nft-row {
+  display: flex;
+  justify-content: space-between;
+}
+.nft-row small {
+  font-size: 8px;
+  color: #9a9a9a;
+}
+.nft-row p {
+  margin: 2px 0 0;
+  font-size: 10px;
+  font-weight: 600;
+}
+.right {
+  text-align: right;
+}
+
+@media (max-width: 560px) {
+  .cat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

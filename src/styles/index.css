@@ -127,7 +127,7 @@ blockquote::before,
 blockquote::after,
 q::before,
 q::after {
-  content: '';
+  content: "";
 }
 
 table {
@@ -159,7 +159,6 @@ svg {
   display: block;
   max-width: 100%;
 }
-
 
 body {
   line-height: 1.5;
